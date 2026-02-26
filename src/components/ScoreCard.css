@@ -1,0 +1,11 @@
+.sc { display:flex; align-items:center; gap:16px; border-radius:16px; padding:14px 18px; margin-bottom:18px; border:1.5px solid; }
+.sc-ring { width:60px; height:60px; border-radius:50%; flex-shrink:0; display:flex; align-items:center; justify-content:center; position:relative; }
+.sc-ring::before { content:''; position:absolute; width:46px; height:46px; background:#fff; border-radius:50%; }
+.sc-num { position:relative; font-family:'Fraunces',serif; font-size:15px; font-weight:800; z-index:1; }
+.sc-info h4 { font-size:13px; font-weight:800; margin-bottom:6px; }
+.sc-pills { display:flex; gap:6px; flex-wrap:wrap; }
+.pill { font-size:11px; font-weight:800; padding:3px 10px; border-radius:100px; }
+.pill-green  { background:#bbf7d0; color:#14532d; }
+.pill-yellow { background:#fde68a; color:#92400e; }
+.pill-red    { background:#fecaca; color:#991b1b; }
+.pill-blue   { background:#bfdbfe; color:#1e40af; }
